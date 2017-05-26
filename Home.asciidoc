@@ -1,3 +1,0 @@
-= Appian Developer Wiki
-
-SAIL[SAIL wiki]
